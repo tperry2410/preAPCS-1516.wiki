@@ -1,0 +1,1 @@
+I think the expectations of writing problems will be to follow those steps in order to come up with an answer to the problem. Because there could be a lot of problem solving for this year, and we need to learn how to follow the steps to answer questions that require problem solving.
